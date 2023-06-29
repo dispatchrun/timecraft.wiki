@@ -1,1 +1,5 @@
-Welcome to the timecraft wiki! This is a work in progress.
+### Getting started
+
+[Installing Timecraft](https://github.com/stealthrocket/timecraft/wiki/Installing-Timecraft)
+
+[Compiling your Go application to WebAssembly](https://github.com/stealthrocket/timecraft/wiki/Compiling-your-Go-application-to-WebAssembly)
