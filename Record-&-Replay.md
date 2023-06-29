@@ -42,7 +42,7 @@ side-effect free. It leverages the deterministic nature of WebAssembly
 module execution to achieve exactly the same execution path as the
 original.
 
-## Using the registry
+## Using the Registry
 
 Timecraft stores resources, such as process logs and WebAssembly modules, in a local registry.
 
