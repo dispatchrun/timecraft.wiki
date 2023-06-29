@@ -15,3 +15,5 @@
 # Using Timecraft
 
 [Record & Replay](https://github.com/stealthrocket/timecraft/wiki/Record-&-Replay)
+
+[Tracing](https://github.com/stealthrocket/timecraft/wiki/Tracing)
