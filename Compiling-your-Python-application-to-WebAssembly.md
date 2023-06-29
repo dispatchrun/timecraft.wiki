@@ -8,10 +8,9 @@ create servers and connect to databases.
 ## Preparing Python
 
 A pre-compiled Python interpreter and patched standard library are provided at:
-* TODO: WASM address
-* TODO: ZIP address
+* https://github.com/stealthrocket/timecraft/suites/13964277385/artifacts/778342884
 
-To build Python yourself, see the instructions in the
+To build Python from scratch, see the instructions in the
 [`./python`](https://github.com/stealthrocket/timecraft/tree/main/python) dir.
 
 ## Running your application with Timecraft
