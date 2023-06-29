@@ -47,7 +47,7 @@ WebAssembly module.
 
 ## Networking applications
 
-You may quickly find that the networking capabilities of GOOS=wasip1 are limited.
+You may quickly find that the networking capabilities of `GOOS=wasip1` are limited.
 
 We have created a library to help with common use cases, such as creating HTTP servers
 and connecting to databases. See https://github.com/stealthrocket/net for usage details.
