@@ -16,7 +16,7 @@
 
 [Record & Replay](https://github.com/stealthrocket/timecraft/wiki/Record-&-Replay)
 
-[Tracing](https://github.com/stealthrocket/timecraft/wiki/Tracing)
+[Execution Tracing](https://github.com/stealthrocket/timecraft/wiki/Execution-Tracing)
 
 [Profiling](https://github.com/stealthrocket/timecraft/wiki/Profiling)
 
