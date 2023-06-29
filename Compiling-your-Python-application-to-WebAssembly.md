@@ -9,7 +9,7 @@ create servers and connect to databases.
 
 A pre-compiled Python interpreter and patched standard library are provided at
 [**Actions** > **Python**](https://github.com/stealthrocket/timecraft/actions/workflows/python.yaml).
-Click on the latest build, scroll down to **Artefacts**, and download the bundle 
+Click on the latest build, scroll down to **Artifacts**, and download the bundle 
 (e.g. https://github.com/stealthrocket/timecraft/suites/13964277385/artifacts/778342884).
 
 To build Python from scratch, see the instructions in the
