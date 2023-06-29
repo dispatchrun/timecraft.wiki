@@ -13,9 +13,13 @@ $ go install golang.org/dl/gotip@latest
 $ gotip download
 ```
 
+```console
+$ GOOS=wasip1 GOARCH=wasm gotip build ...
+```
+
 ## Compiling your application
 
-To compile your application, instead of calling `go build`, call:
+Instead of using `go build`, use:
 
 ```console
 $ GOOS=wasip1 GOARCH=wasm gotip build -o app.wasm <path/to/main/pkg>
