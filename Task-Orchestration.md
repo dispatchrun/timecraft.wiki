@@ -2,7 +2,8 @@ Timecraft includes a technical preview of a task orchestration feature.
 
 At a high level, applications are able to submit tasks for execution, and
 let the runtime figure out the best way of scheduling and executing those
-tasks.
+tasks. Processes that are spawned to execute tasks are themselves able to
+submit tasks, allowing for arbitrarily complex graphs of execution.
 
 WebAssembly modules running in Timecraft are able to interact with the
 runtime through the Timecraft SDK, to submit tasks, to wait until they're
@@ -17,7 +18,7 @@ Python:
 * https://github.com/stealthrocket/timecraft/blob/main/testdata/python/timecraft_test.py
 * https://github.com/stealthrocket/timecraft/blob/main/testdata/python/worker.py
 
-# Task Durability
+# Durability
 
 At this stage, tasks do not live past a restart or crash of the root process.
 Timecraft V1 will leverage the record of execution to automatically resume tasks
