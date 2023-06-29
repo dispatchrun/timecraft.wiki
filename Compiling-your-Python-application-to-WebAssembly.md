@@ -1,5 +1,5 @@
 Python applications aren't compiled to WebAssembly. Rather, a Python interpreter (cpython)
-is compiled to WebAssembly and interprets your Python application as it would otherwise.
+is compiled to WebAssembly and interprets your Python application as it would normally.
 
 ## Preparing Python
 
@@ -7,6 +7,33 @@ A pre-compiled Python interpreter and patched standard library are provided at:
 * TODO: WASM address
 * TODO: ZIP address
 
+To build Python yourself, see the instructions in the
+[`./python`](https://github.com/stealthrocket/timecraft/tree/main/python) dir.
+
 ## Running your application with Timecraft
 
-TODO
+### Preparing dependencies
+
+It's recommended that you install your Python dependencies in a virtualenv:
+
+```console
+$ python3 -m venv env
+$ source ./env/bin/activate
+(env) $ pip install -r /path/to/requirements.txt
+```
+
+### Running Timecraft
+
+The Python interpreter needs to know where dependencies are installed
+and where the standard library ZIP is located.
+
+```
+$ export PYTHONHOME=env
+$ export PYTHONPATH=python311.zip:$PYTHONHOME
+```
+
+You can now run your application:
+
+```
+$ timecraft run python.wasm main.py
+```
