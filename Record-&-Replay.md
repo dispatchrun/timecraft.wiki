@@ -2,10 +2,9 @@
 
 Timecraft records a trace of execution to a log, and stores the log and the WebAssembly module that was executed in its local registry.
 
-Here's an example:
+Here's an example (`hello.go`):
 
-```console
-$ cat hello.go
+```go
 package main
 
 import "fmt"
