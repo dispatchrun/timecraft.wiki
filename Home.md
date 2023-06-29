@@ -1,4 +1,4 @@
-## Getting started
+## Getting Started
 
 [Installing Timecraft](https://github.com/stealthrocket/timecraft/wiki/Installing-Timecraft)
 
