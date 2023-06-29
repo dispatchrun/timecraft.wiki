@@ -1,3 +1,6 @@
+Timecraft can generate traces from the record of execution. These traces weren't emitted
+during execution, they are generated after the fact.
+
 # System Call Tracing
 
 To show a trace of [WASI](https://wasi.dev/) system calls made by the WebAssembly module, use:
