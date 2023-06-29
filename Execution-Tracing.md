@@ -30,8 +30,6 @@ b5770968-2ec7-4307-b613-61e8e9b2f9d2
 Hello, World!
 ```
 
-## TCP/UDP Tracing
-
 To trace low-level networking activity, use:
 
 ```
@@ -74,8 +72,6 @@ $ timecraft trace network -v b5770968-2ec7-4307-b613-61e8e9b2f9d2
 000000d0  0a                                                |.|
 ```
 
-## HTTP/1 Tracing
-
 To trace HTTP requests, use:
 
 ```
@@ -83,7 +79,7 @@ $ timecraft trace request b5770968-2ec7-4307-b613-61e8e9b2f9d2
 2023/06/30 08:13:24.326929 HTTP 172.16.0.0:49152 > 44.194.85.187:443: GET / => 200 OK
 ```
 
-To show headers/body, use `-v`:
+To show HTTP headers/body, use `-v`:
 
 ```
 $ timecraft trace request -v b5770968-2ec7-4307-b613-61e8e9b2f9d2
