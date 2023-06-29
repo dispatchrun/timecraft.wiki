@@ -2,7 +2,13 @@ Timecraft includes a technical preview of a task orchestration feature.
 
 At a high level, applications are able to submit tasks for execution, and
 let the runtime figure out the best way of scheduling and executing those
-tasks. Processes that are spawned to execute tasks are themselves able to
+tasks.
+
+The runtime will spawn additional WebAssembly module processes to execute
+tasks. These processes are completely isolated from the processes that
+submitted the tasks, opening up new possibilities in terms of polyglot
+applications and applications that need to run untrusted code.
+Processes that are spawned to execute tasks are themselves able to
 submit tasks, allowing for arbitrarily complex graphs of execution.
 
 WebAssembly modules running in Timecraft are able to interact with the
