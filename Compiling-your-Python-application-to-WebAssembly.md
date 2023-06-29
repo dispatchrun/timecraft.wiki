@@ -27,6 +27,10 @@ $ source ./env/bin/activate
 The Python interpreter needs to know where dependencies are installed
 and where the standard library ZIP is located.
 
+Assuming both the interpreter (`python.wasm`) and standard library (`python311.zip`)
+are located in the current directory, you can pass this information to the
+interpreter like so:
+
 ```
 $ export PYTHONHOME=env
 $ export PYTHONPATH=python311.zip:$PYTHONHOME
