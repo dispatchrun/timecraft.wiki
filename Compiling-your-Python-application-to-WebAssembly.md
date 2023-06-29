@@ -1,5 +1,9 @@
-Python applications aren't compiled to WebAssembly. Rather, a Python interpreter (cpython)
+Python applications aren't compiled to WebAssembly. Rather, a Python interpreter (CPython)
 is compiled to WebAssembly and interprets your Python application as it would normally.
+
+Minor patches have been made to both the CPython interpreter and standard library to ensure
+that applications are able to create POSIX style sockets. This enables Python applications to
+create servers and connect to databases.
 
 ## Preparing Python
 
