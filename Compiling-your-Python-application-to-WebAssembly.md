@@ -3,7 +3,7 @@ is compiled to WebAssembly and interprets your Python application as it would no
 
 Minor patches have been made to both the CPython interpreter and standard library to ensure
 that applications are able to create POSIX style sockets. This enables Python applications to
-create servers and connect to databases.
+create servers and connect to databases. We intend to upstream our patches at some stage.
 
 ## Preparing Python
 
@@ -17,8 +17,6 @@ at the root of the repository.
 
 To build Python from scratch, see the instructions in the
 [`./python`](https://github.com/stealthrocket/timecraft/tree/main/python) dir.
-
-Note that we intend to upstream our patches at some stage.
 
 ## Running your application with Timecraft
 
