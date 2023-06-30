@@ -15,6 +15,8 @@ Click on the latest build, scroll down to **Artifacts**, and download the bundle
 To build Python from scratch, see the instructions in the
 [`./python`](https://github.com/stealthrocket/timecraft/tree/main/python) dir.
 
+Note that we intend to upstream our patches at some stage.
+
 ## Running your application with Timecraft
 
 ### Preparing dependencies
