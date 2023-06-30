@@ -1,6 +1,7 @@
-Timecraft can generate CPU and memory profiles from historical records of execution.
+Timecraft can generate CPU and memory profiles from a historical trace of execution.
 
-Timecraft uses [wzprof](https://github.com/stealthrocket/wzprof) to profile WebAssembly applications.
+Timecraft uses [wzprof](https://github.com/stealthrocket/wzprof) to profile applications
+compiled to WebAssembly.
 For a deep dive into the technology, see [this blog post](https://blog.stealthrocket.tech/performance-in-the-spotlight-webassembly-profiling-for-everyone/).
 
 # Generating Profiles
